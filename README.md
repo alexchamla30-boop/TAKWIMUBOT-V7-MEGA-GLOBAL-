@@ -1,0 +1,2 @@
+# TAKWIMUBOT-V7-MEGA-GLOBAL-
+Takwimu 
